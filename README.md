@@ -1,6 +1,16 @@
 # RISC-V High Precision Code Base — Coding Challenge
 
-This repository contains my solutions to the **Broadening the RISC-V High Precision Code Base and Reach** coding challenge. The goal was to build small, self-contained demonstrations of classic computer science concepts, specifically **recursion** and **iteration**, using scripted languages and Bash, in a way that runs cleanly on RISC-V Linux systems.
+This repository contains my solutions to the **Broadening the RISC-V High Precision Code Base and Reach** coding challenge. The goal was to build small, self-
+
+
+
+
+
+
+
+
+
+contained demonstrations of classic computer science concepts, specifically **recursion** and **iteration**, using scripted languages and Bash, in a way that runs cleanly on RISC-V Linux systems.
 
 Two iconic problems where given: **Tower of Hanoi** to illustrate recursion, and **Conway's Game of Life** to illustrate iteration. Both the problems were solved with animated terminal graphics so you can actually watch the algorithms work in real time.
 
@@ -73,11 +83,11 @@ DELAY=1     # Pause between moves (seconds)
 
 #### Terminal output of Python Script
 
-
+[![▶ Tower of Hanoi Python Demo](https://img.youtube.com/vi/FDbo3c92BqY/0.jpg)](https://youtu.be/FDbo3c92BqY)
 
 #### Terminal output of Bash Script
 
-
+[![▶ Tower of Hanoi Bash Demo](https://img.youtube.com/vi/JDo_IV5WxM0/0.jpg)](https://youtu.be/JDo_IV5WxM0)
 
 ---
 
@@ -150,11 +160,11 @@ Both versions seed the grid with a mix of random cells and a named **glider** pa
 
 #### Terminal output of Python Script
 
-
+[![▶ Conway's Game of Life Python Demo](https://img.youtube.com/vi/ow5WVdhAa8c/0.jpg)](https://youtu.be/ow5WVdhAa8c)
 
 #### Terminal output of Bash Script
 
-
+[![▶ Conway's Game of Life Bash Demo](https://img.youtube.com/vi/yhtfrjIEANk/0.jpg)](https://youtu.be/yhtfrjIEANk)
 
 ---
 
